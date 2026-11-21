@@ -25,7 +25,7 @@ When a country marker is present, `countryCode` remains null. A marker is not an
 
 Location describes Cloudflare's estimate for the visitor IP. It is not precise physical location, verified residence, language preference, delivery eligibility or authorization.
 
-Postal code, latitude, longitude and metro code are planned additions; they are not properties in 0.9.0.
+Latitude, longitude and metro code are planned additions; they are not properties in 0.9.0. Postal-code support is excluded from the initial 1.x requirements and has no promised release target.
 
 ## Request context properties
 

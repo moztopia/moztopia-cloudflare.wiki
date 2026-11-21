@@ -10,6 +10,7 @@ Planning baseline: 0.9.1 Cirrus at `51efce6322f857b02f950036391ce9418df8112a`, 2
 - The wiki is the human-facing source of truth; root README is a brief introduction. Maintain the wiki in the ignored local Git checkout, never through the website/browser.
 - Keep the example self-contained and mobile-first, using PHP 8.5.13 and simple Docker startup on localhost:8080. Runnable examples may publish loopback ports.
 - Keep the SDK coherent, typed, structured and usable from DI, facades, Blade and tests. Unknown values and effects must be explicit.
+- Owner scope update on 2026-11-21: remove postal codes and postal-code enrichment from initial 1.x requirements, including [#21](https://github.com/moztopia/moztopia-cloudflare/issues/21). Coordinates and metro code remain planned. This supersedes the earlier postal-code requirement; no later release or GeoLookup dependency is selected.
 
 ## Unresolved owner decisions and explicit holds
 

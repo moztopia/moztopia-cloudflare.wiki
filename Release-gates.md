@@ -18,7 +18,7 @@ Accept [#14](https://github.com/moztopia/moztopia-cloudflare/issues/14) only whe
 
 1. Coexistence tests pass in both provider orders, discovery modes, publishing and config-cached consumers; legacy configuration continues to work ([#19](https://github.com/moztopia/moztopia-cloudflare/issues/19)).
 2. The chosen consumer-testing contract has recorded owner review and executable known/unknown/malformed/untrusted fixtures that reset across tests and requests ([#9](https://github.com/moztopia/moztopia-cloudflare/issues/9)). `shouldReceive()` is not assumed to work with the current final service.
-3. Geography parsing validates trusted supplied fields, finite coordinate bounds and missing/malformed input; the example shows useful fallbacks ([#21](https://github.com/moztopia/moztopia-cloudflare/issues/21)).
+3. Geography parsing validates the planned latitude, longitude and metro code fields, finite coordinate bounds and missing/malformed input; the example shows useful fallbacks ([#21](https://github.com/moztopia/moztopia-cloudflare/issues/21)). Postal codes do not gate initial 1.x.
 4. Diagnostics correctly distinguish trust/missing/rejected/parsed states, redact by default, and do not invent live-browser observations in CLI ([#20](https://github.com/moztopia/moztopia-cloudflare/issues/20)).
 5. Trust and active-container regressions pass across consecutive requests and supported worker/test scenarios ([#22](https://github.com/moztopia/moztopia-cloudflare/issues/22)).
 6. Actual automated runs cover the effective supported PHP/Laravel/Testbench constraints, formatting/Composer checks and example asset/application checks ([#23](https://github.com/moztopia/moztopia-cloudflare/issues/23)). No Cloudflare secrets are needed for ordinary tests.

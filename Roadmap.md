@@ -12,7 +12,7 @@ Delivery feature [#14](https://github.com/moztopia/moztopia-cloudflare/issues/14
 
 - [#19](https://github.com/moztopia/moztopia-cloudflare/issues/19): compatible alias, configuration, container and publishing coexistence.
 - [#9](https://github.com/moztopia/moztopia-cloudflare/issues/9): supported consumer testing and fixtures; existing owner contract-review hold remains.
-- [#21](https://github.com/moztopia/moztopia-cloudflare/issues/21): nullable supplied postal code, coordinates and metro code.
+- [#21](https://github.com/moztopia/moztopia-cloudflare/issues/21): nullable supplied coordinates and metro code.
 - [#20](https://github.com/moztopia/moztopia-cloudflare/issues/20): redacted local diagnostics and console configuration checks.
 - [#22](https://github.com/moztopia/moztopia-cloudflare/issues/22): trust-boundary and consecutive-request/worker/test isolation.
 - [#23](https://github.com/moztopia/moztopia-cloudflare/issues/23): automate supported PHP/Laravel checks and the PHP 8.5.13 example.
@@ -41,6 +41,8 @@ Delivery feature [#16](https://github.com/moztopia/moztopia-cloudflare/issues/16
 - [#30](https://github.com/moztopia/moztopia-cloudflare/issues/30): complete wiki/examples/support matrix and verifiable release-readiness evidence.
 
 The gate is confidence in the SDK developers use. It is not parity with every Cloudflare product. The [Release gates](Release-gates) page defines the evidence required; pre-1.0 status does not justify silent breaks.
+
+Postal codes and postal-code enrichment are excluded from the **initial 1.x requirements** by owner decision. They have no promised release target. A possible optional GeoLookup integration remains an unselected idea and is not a dependency of this roadmap.
 
 ## Separate optional and discovery work
 

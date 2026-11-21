@@ -42,4 +42,14 @@ Changing configuration should follow the host's normal cache rebuild procedure. 
 
 Synthetic package tests cover legacy and canonical usage, explicit empty/invalid precedence, warm-container changes, Blade alias usage, discovery manifests in both package orders, manual provider registration in both provider orders, configuration caching and canonical publishing without overwriting a companion file. The companion providers model overlapping API-wrapper responsibilities; they are not claims of installed Hampel/GhostCompiler compatibility. Real consuming-application verification remains required by the [Release gates](Release-gates).
 
+Additional isolated consumer probes installed **Hampel 1.3.0** and **GhostCompiler 1.0.6** separately alongside the exact coexistence commit `fab47bb76ed2065b231a8f002264999083476bd4`, Laravel 13.43.0 and PHP 8.5.13. Both actual providers passed in both registration orders with Docker networking disabled: manager bindings, preserved configuration, the canonical facade alias, trust precedence and isolated canonical publication mappings were checked. No real API credentials or API calls were used. These manual-bootstrap probes complement the synthetic suite; they do not replace the final real-application/HTTP/worker acceptance gate.
+
+## Independent CI work
+
+[Issue #23](https://github.com/moztopia/moztopia-cloudflare/issues/23) is being prepared on the separate [wip/0/23-supported-ci branch](https://github.com/moztopia/moztopia-cloudflare/tree/wip/0/23-supported-ci). Its proposed workflow resolves Laravel 12/Testbench 10 and Laravel 13/Testbench 11 independently for PHP 8.4.27, 8.5.12 and 8.5.13, using official Docker images and verifying the exact runtime. Package changes also check the consuming example; example implementation changes run only the affected example checks. Documentation-only changes skip those builds.
+
+The existing example build verifies locked dependencies and TypeScript/assets, runs tests/formatting on PHP 8.5.13 and performs a local loopback HTTP smoke check. The workflow has read-only repository permissions, no persisted checkout credential, no Cloudflare secret/live account and no release/deployment/image-publication step. A final aggregate check rejects failed or cancelled selected jobs.
+
+The workflow passes local actionlint/schema/shell validation, including eight changed-path cases and six aggregate-result cases. [GitHub run 44915821698](https://github.com/moztopia/moztopia-cloudflare/actions/runs/44915821698) completed successfully for commit `d6bb229449bb53b98e96593492fe38bf058891d0`: all six PHP/framework jobs, the example job, selector and aggregate check passed. That CI commit is independent of the unmerged coexistence branch; the combined phase head must be checked again before integration. This workflow is not yet in tagged source 0.9.1 or integrated develop.
+
 Maintained by-dolly.

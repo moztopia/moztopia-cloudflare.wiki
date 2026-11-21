@@ -12,6 +12,12 @@
 - [Branding](Branding)
 - [SDK contract](SDK-contract)
 - [Roadmap](Roadmap)
+- [Release gates](Release-gates)
+- [Optional credential-free additions](Optional-credential-free)
+- [V2 discovery](V2-discovery)
+- [Planning decisions](Planning-decisions)
+- [Ecosystem review](Ecosystem-review)
+- [Ecosystem inventory](Ecosystem-inventory)
 
 [Source](https://github.com/moztopia/moztopia-cloudflare) · [Release 0.9.0](https://github.com/moztopia/moztopia-cloudflare/releases/tag/0.9.0)
 

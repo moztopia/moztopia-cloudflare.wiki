@@ -24,6 +24,18 @@ The [field reference](Visitor-and-request-context) and [tagged source](https://g
 
 The service class is final. In 0.9.0, direct facade mocking with `shouldReceive()` cannot replace it. Application tests can pass immutable snapshots to views or use synthetic requests through the real service. A dedicated testability contract is planned; see [Blade and testing](Blade-and-testing).
 
+## Credential-free 1.0 and optional v2 boundaries
+
+All capabilities required for 1.0.0 remain credential-free. Installation, discovery, resolution and ordinary visitor/request-context reads need no API token, service secret or signing secret and perform no outbound requests. Public identifiers and public keys are configuration, not secret credentials; browser requests, public-data downloads and key refresh still require explicit scope/configuration and privacy/failure handling. They must not become hidden context-read effects.
+
+Proposed future responsibility groups are context snapshots, diagnostics, local image builders and response policies. These are design boundaries, not new shipped methods. Each feature must present intended controller/service/DI/facade/Blade/test usage, naming, typed results, unknowns, effects and configuration precedence before implementation. Compatible identifiers/publishing come first in [#19](https://github.com/moztopia/moztopia-cloudflare/issues/19); the chosen consumer-test seam in [#9](https://github.com/moztopia/moztopia-cloudflare/issues/9) retains its owner review gate.
+
+V2.x discovery may recommend optional authenticated modules in the same Laravel package. Their configuration/credential resolution must be lazy and feature-specific: installing the package and using the credential-free core must keep working without tokens or remote calls. Use explicit effectful operations, scoped account/zone/resource selection, Laravel-native fakeable transport where appropriate, structured failures and bounded idempotency-aware retries. R2 keys, Turnstile secrets and image signing keys are not interchangeable with account API tokens.
+
+No v2 method, dependency split, selected module bundle or later codename is approved by the planning records. Review the [V2 discovery](V2-discovery) assessments and [#50](https://github.com/moztopia/moztopia-cloudflare/issues/50) before implementation. Keep current public methods/configuration compatible and document any future migration/deprecation deliberately. **Cirrus remains through and including 1.0.0**.
+
+The [Release gates](Release-gates) define required evidence. The [Roadmap](Roadmap), [Optional credential-free additions](Optional-credential-free), [Ecosystem review](Ecosystem-review) and [Planning decisions](Planning-decisions) distinguish committed scope, optional candidates, source rationale and unresolved owner choices.
+
 ## Design principles for extensions
 
 1. **Start with consumer usage.** Write examples for controllers, services, Blade and tests before finalizing a public feature. Review whether each call is understandable without knowing the implementation.
@@ -50,7 +62,7 @@ A feature is not ready merely because its underlying Cloudflare endpoint can be 
 
 ## Current exclusions
 
-The current direction is credential-free application functionality. Account/DNS administration, authenticated purge APIs, remote WAF synchronization, tunnel lifecycle management and secret-backed service drivers are outside this scope.
+The committed direction through 1.0 is credential-free application functionality. Account/DNS administration, authenticated purge APIs, remote WAF synchronization, tunnel lifecycle management and secret-backed service drivers are outside the required 1.0 scope; selected optional authenticated work is only being evaluated in the separate v2.x discovery backlog.
 
 Some integrations can use public identifiers or public verification keys without an API secret. They still need individual design review: Access identity verification, for example, introduces authentication responsibilities beyond reading visitor context.
 

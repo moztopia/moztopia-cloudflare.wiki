@@ -18,7 +18,12 @@ This guide describes the **0.9.0 — Cirrus runtime contract**. The 0.9.1 docume
 - [Development and verification](Development-and-verification): contributor setup, package checks and validation limits.
 - [Branding](Branding): logo, family references and generation prompt.
 - [SDK contract](SDK-contract): current guarantees and the principles governing extensions.
-- [Roadmap](Roadmap): the three planned releases toward 1.0.
+- [Roadmap](Roadmap): three credential-free release phases, issue links and delivery order.
+- [Release gates](Release-gates): evidence required before each future release.
+- [Optional credential-free additions](Optional-credential-free): seven independently selected candidates.
+- [V2 discovery](V2-discovery): optional authenticated capability, individually assessed.
+- [Planning decisions](Planning-decisions): settled scope, explicit review holds and remaining owner decisions.
+- [Ecosystem review](Ecosystem-review): source inspiration, decisions and full review inventory.
 
 ## What is available now
 
@@ -49,4 +54,4 @@ Image builders, cache-policy helpers, a doctor command, expanded location fields
 - [Owning GitHub Project](https://github.com/orgs/moztopia/projects/67)
 - [Apache-2.0 license](https://github.com/moztopia/moztopia-cloudflare/blob/0.9.0/LICENSE)
 
-Guide established for source `db0245fa49fb08a2351a453e671f73aeb286c3ab` on 2026-11-21. Maintained by-dolly.
+Runtime guide established for source `db0245fa49fb08a2351a453e671f73aeb286c3ab`; plan verified against tagged source 0.9.1, `51efce6322f857b02f950036391ce9418df8112a`, on 2026-11-21. Planning does not add runtime features. Maintained by-dolly.

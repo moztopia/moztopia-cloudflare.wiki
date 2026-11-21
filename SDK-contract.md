@@ -4,6 +4,10 @@ Moztopia Cloudflare is one Laravel package, `moztopia/cloudflare`. Its public SD
 
 This page distinguishes the released API from design principles for future work. It does not introduce additional methods.
 
+## Release identity
+
+**Cirrus** is the persistent release name through and including **1.0.0**. Keep the numeric source version in `VERSION` and the name in `RELEASE_NAME`. Version advances and branch promotions preserve Cirrus; a later name requires a separate explicit owner decision. The [Roadmap](Roadmap) lists the planned versions.
+
 ## Released surface: 0.9.0 Cirrus
 
 `Cloudflare::visitor()` returns an immutable `Visitor` snapshot. `Cloudflare::requestContext()` returns an immutable `RequestContext` snapshot. The injectable `Moztopia\Cloudflare\Cloudflare\Cloudflare` service exposes the same reads.

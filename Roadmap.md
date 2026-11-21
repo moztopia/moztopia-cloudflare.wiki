@@ -2,6 +2,8 @@
 
 The current release is **0.9.0 — Cirrus**. The owner agreed to three planned releases toward 1.0. This is intended future scope, not a claim that these capabilities are already available or that a release date has been committed.
 
+**Cirrus remains the release name for every release through and including 1.0.0.** Numeric version increments and promotions do not change the name. The planned releases are **0.10.0 — Cirrus**, **0.11.0 — Cirrus** and **1.0.0 — Cirrus**. The source `RELEASE_NAME` already records Cirrus; preserve it throughout this sequence. A later name requires a separate explicit owner decision.
+
 ## Phase 1: 0.10.0 — strengthen the core
 
 - Resolve package alias/configuration/publishing coexistence with a deliberate compatibility path.

@@ -19,6 +19,7 @@ This guide describes the **0.9.0 — Cirrus runtime contract**. The 0.9.1 docume
 - [Branding](Branding): logo, family references and generation prompt.
 - [SDK contract](SDK-contract): current guarantees and the principles governing extensions.
 - [Roadmap](Roadmap): three credential-free release phases, issue links and delivery order.
+- [Unreleased core work](Unreleased-core): proposed coexistence identifiers, clearly separated from tagged behavior.
 - [Release gates](Release-gates): evidence required before each future release.
 - [Optional credential-free additions](Optional-credential-free): seven independently selected candidates.
 - [V2 discovery](V2-discovery): optional authenticated capability, individually assessed.

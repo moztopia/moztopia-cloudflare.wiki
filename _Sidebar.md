@@ -12,6 +12,7 @@
 - [Branding](Branding)
 - [SDK contract](SDK-contract)
 - [Roadmap](Roadmap)
+- [Unreleased core work](Unreleased-core)
 - [Release gates](Release-gates)
 - [Optional credential-free additions](Optional-credential-free)
 - [V2 discovery](V2-discovery)

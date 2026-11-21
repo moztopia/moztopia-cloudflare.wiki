@@ -17,6 +17,16 @@ The example pins **PHP 8.5.13**. Its image builds the locked Composer dependenci
 
 Examples are excluded from package source archives. Use a Git clone to get the runnable application.
 
+To use another port:
+
+```sh
+EXAMPLE_PORT=8081 docker compose up
+```
+
+Stop with Ctrl+C, or use `docker compose down` after detached startup. Rebuild after source changes with `docker compose up --build`; the image contains a snapshot of the example and root package.
+
+The full repository is required because the Composer path repository points to `../../`. The example is self-contained in its runtime, rather than an independently copyable application. Runnable examples have an explicit owner exception allowing published loopback ports for straightforward clone-and-run use; this changes no other application's ingress policy.
+
 ## Pages
 
 - **Visitor context** shows location fields and their unknown states.
@@ -41,6 +51,16 @@ The example does not provision tunnels, DNS records or API credentials. Its Comp
 
 An optional accountless Quick Tunnel recipe is a future documentation possibility, not a current package command or a guarantee that every managed location header will be present.
 
+All example HTML uses `private, no-store` to avoid sharing personalized output across visitors. Theme preferences are remembered locally when storage is available. Language selection preserves the page/scenario and uses a non-sensitive locale cookie. Planned-only languages are not offered in the picker; initial Thai/Arabic copy should receive human language review before wider publication.
+
+For live ingress, set the environment value when recreating the container:
+
+```sh
+CLOUDFLARE_TRUSTED_PROXIES=192.0.2.10 docker compose up --force-recreate
+```
+
+Replace the documentation address with your verified controlled ingress. The default is empty; this command does not configure Cloudflare settings or provision a tunnel.
+
 ## Checks
 
 From `examples/website/`:
@@ -48,10 +68,14 @@ From `examples/website/`:
 ```sh
 docker compose run --rm website composer test
 docker compose run --rm website composer lint
+docker compose run --rm website composer validate --strict
+docker compose run --rm website php --version
 ```
 
 The image build also checks TypeScript and compiles assets. Synthetic tests cover application pages and harness behavior. A successful simulated scenario is not proof that a live Cloudflare deployment has been configured.
 
-Source: [example guide](https://github.com/moztopia/moztopia-cloudflare/blob/0.9.0/examples/website/README.md), [Compose configuration](https://github.com/moztopia/moztopia-cloudflare/blob/0.9.0/examples/website/docker-compose.yaml).
+The example source is covered by the repository’s Apache-2.0 license; third-party dependencies retain their own licenses.
+
+Source: [Compose configuration](https://github.com/moztopia/moztopia-cloudflare/blob/0.9.0/examples/website/docker-compose.yaml).
 
 Maintained by-dolly.

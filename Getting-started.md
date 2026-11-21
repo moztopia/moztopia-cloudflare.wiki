@@ -76,6 +76,6 @@ The current release uses the common `Cloudflare` alias, `cloudflare` configurati
 
 A distinct, backward-compatible coexistence scheme is planned. It has not yet shipped.
 
-See [Blade and testing](Blade-and-testing) and the [tagged README](https://github.com/moztopia/moztopia-cloudflare/blob/0.9.0/README.md) for more usage details.
+See [Blade and testing](Blade-and-testing) and [Visitor and request context](Visitor-and-request-context) for more usage details.
 
 Maintained by-dolly.

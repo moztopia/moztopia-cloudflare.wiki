@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/moztopia/moztopia-cloudflare/develop/logo.png" width="220" alt="Moztopia Cloudflare"></p>
+
 **Moztopia Cloudflare**
 
 - [Home](Home)
@@ -6,6 +8,8 @@
 - [Visitor and request context](Visitor-and-request-context)
 - [Blade and testing](Blade-and-testing)
 - [Example website](Example-website)
+- [Development and verification](Development-and-verification)
+- [Branding](Branding)
 - [SDK contract](SDK-contract)
 - [Roadmap](Roadmap)
 

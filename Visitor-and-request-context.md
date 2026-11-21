@@ -13,7 +13,7 @@ $context = Cloudflare::requestContext();
 
 All properties below are nullable strings:
 
-- `countryCode`: a validated country code from `CF-IPCountry`.
+- `countryCode`: a country code validated against the Symfony country-code dataset, from `CF-IPCountry`.
 - `continentCode`: one of AF, AN, AS, EU, NA, OC or SA from `CF-IPContinent`.
 - `region`: estimated region/state name from `CF-Region`.
 - `regionCode`: region code from `CF-Region-Code`.
@@ -31,14 +31,14 @@ Postal code, latitude, longitude and metro code are planned additions; they are 
 
 - `trusted`: a boolean indicating whether the configured immediate peer was accepted; false by default.
 - `clientIp`: a nullable valid IPv4/IPv6 string from `CF-Connecting-IP`.
-- `rayId`: a nullable validated Ray identifier from `CF-Ray`, including its three-letter data-centre suffix.
+- `rayId`: a nullable Ray identifier from `CF-Ray`: 16–32 hexadecimal characters followed by a hyphen and a three-letter data-centre suffix.
 - `scheme`: nullable `http` or `https` from `CF-Visitor` JSON.
 
 The Ray suffix identifies Cloudflare infrastructure involved in the request; it is not the visitor's region. Worker subrequests and Pseudo IPv4 can affect client-IP semantics, so consult Cloudflare's documentation for your deployment.
 
 ## Invalid or missing values
 
-Absent, untrusted or malformed values return null. Parsing rejects multiple values where one is expected, invalid UTF-8, control characters and malformed structured fields. Free-form location strings are limited to 256 bytes and must still be escaped when rendered.
+Absent, untrusted or malformed values return null. Parsing rejects multiple values where one is expected, invalid UTF-8, control characters and malformed structured fields. Location header values are limited to 256 bytes and must still be escaped when rendered.
 
 An accepted peer may supply only some fields. Always check the particular field needed by the application instead of treating `trusted` as a complete-data flag.
 

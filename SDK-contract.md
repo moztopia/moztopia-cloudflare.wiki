@@ -4,6 +4,10 @@ Moztopia Cloudflare is one Laravel package, `moztopia/cloudflare`. Its public SD
 
 This page distinguishes the released API from design principles for future work. It does not introduce additional methods.
 
+## Documentation ownership
+
+The wiki is the source of truth for project human-facing documentation. Keep detailed usage, configuration, examples, contributor guidance and roadmap decisions here. The root README introduces the package and links here; folder READMEs provide local context and quick entry points. Preserve agent operational instructions in their existing source locations. Version records, changelogs, license text and implementation/tests remain canonical source artifacts; link to them rather than maintaining competing copies. Update the relevant wiki pages when a public contract changes.
+
 ## Release identity
 
 **Cirrus** is the persistent release name through and including **1.0.0**. Keep the numeric source version in `VERSION` and the name in `RELEASE_NAME`. Version advances and branch promotions preserve Cirrus; a later name requires a separate explicit owner decision. The [Roadmap](Roadmap) lists the planned versions.

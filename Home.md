@@ -13,20 +13,21 @@ This guide describes the **0.9.0 — Cirrus runtime contract**. The 0.9.1 docume
 - [Getting started](Getting-started): requirements, installation and first use.
 - [Trusted ingress](Trusted-ingress): configure the actual proxy that connects to Laravel.
 - [Visitor and request context](Visitor-and-request-context): the released API and field meanings.
+- [Diagnostics and doctor](Diagnostics-and-doctor): unreleased redacted request assessments and local synthetic checks.
 - [Blade and testing](Blade-and-testing): application examples, escaping, fallbacks and tests.
 - [Example website](Example-website): run the mobile-first demonstration with Docker.
 - [Development and verification](Development-and-verification): contributor setup, package checks and validation limits.
 - [Branding](Branding): logo, family references and generation prompt.
 - [SDK contract](SDK-contract): current guarantees and the principles governing extensions.
 - [Roadmap](Roadmap): three credential-free release phases, issue links and delivery order.
-- [Unreleased core work](Unreleased-core): proposed coexistence identifiers, clearly separated from tagged behavior.
+- [Unreleased core work](Unreleased-core): coexistence, fixtures, geography and diagnostics, clearly separated from tagged behavior.
 - [Release gates](Release-gates): evidence required before each future release.
 - [Optional credential-free additions](Optional-credential-free): seven independently selected candidates.
 - [V2 discovery](V2-discovery): optional authenticated capability, individually assessed.
 - [Planning decisions](Planning-decisions): settled scope, explicit review holds and remaining owner decisions.
 - [Ecosystem review](Ecosystem-review): source inspiration, decisions and full review inventory.
 
-## What is available now
+## What is available in tagged 0.9.1
 
 The package exposes two methods:
 
@@ -45,7 +46,7 @@ The package has an auto-discovered service provider, a facade, dependency inject
 
 The core needs no Cloudflare API token, database, scheduler or `cloudflared` process. Installing or reading it does not enable Cloudflare settings, alter Laravel's trusted proxies, select an application locale or create a tunnel.
 
-Image builders, cache-policy helpers, a doctor command, expanded location fields and dedicated test fixtures are future work. The current package does not discover every enabled Cloudflare product or probe `/cdn-cgi/trace`. A future trace client would be a separate diagnostic API: a request sent by Laravel describes the server’s connection, rather than the incoming visitor.
+Image builders and cache-policy helpers remain future work. The doctor, expanded location fields and dedicated fixtures are implemented in [unreleased core work](Unreleased-core), and remain absent from tagged 0.9.1. The current package does not discover every enabled Cloudflare product or probe `/cdn-cgi/trace`. A future trace client would be a separate diagnostic API: a request sent by Laravel describes the server’s connection, rather than the incoming visitor.
 
 ## Project links
 

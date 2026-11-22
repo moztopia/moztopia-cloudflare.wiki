@@ -6,6 +6,7 @@
 - [Getting started](Getting-started)
 - [Trusted ingress](Trusted-ingress)
 - [Visitor and request context](Visitor-and-request-context)
+- [Diagnostics and doctor](Diagnostics-and-doctor)
 - [Blade and testing](Blade-and-testing)
 - [Example website](Example-website)
 - [Development and verification](Development-and-verification)

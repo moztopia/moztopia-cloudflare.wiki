@@ -31,6 +31,20 @@ An [unreleased CI workflow](Unreleased-core#collected-ci-work) has passed actual
 
 For application-owned view and request tests, including the current final-service facade-mocking limitation, read [Blade and testing](Blade-and-testing).
 
+## Unreleased core trust and worker checks
+
+Source `13a6099c7352189b24808ab7b78a78c78f212daf` adds [#22](https://github.com/moztopia/moztopia-cloudflare/issues/22) verification in [PR #56](https://github.com/moztopia/moztopia-cloudflare/pull/56). After installing root development dependencies, run the focused checks with:
+
+```sh
+vendor/bin/pest tests/Cloudflare/TrustTest.php tests/Cloudflare/IsolationTest.php
+```
+
+The standard `composer test` runs them as part of the complete suite without a server or Cloudflare account. Root `require-dev` includes Octane; its actual Worker and native listeners run against Testbench's application while the bootstrap factory and transport client are adapted. There is no skip when Octane is absent: install the declared development dependencies. A consumer receives no Octane runtime requirement, and the example lockfile's metadata refresh installs no Octane package.
+
+All six combinations of PHP 8.4.27/8.5.12/8.5.13 with Laravel 12.73.0/Testbench 10.12.0 or Laravel 13.43.0/Testbench 11.3.0 pass **195 tests / 2,939 assertions**, running in official PHP containers with networking disabled. The resolved Octane version is 2.25.0. Root Pint checks 56 repository PHP files, including 26 example files. The PHP 8.5.13 example separately passes **41 tests / 720 assertions** and Pint for 26 files; strict package/example Composer validation passes. Dependency installation uses network access separately from those tests.
+
+See [Trusted ingress](Trusted-ingress#unreleased-expanded-trust-and-isolation-verification) for the tested behavior and topology/lifecycle limits, and [Unreleased core](Unreleased-core) for actual PR CI evidence. This does not replace the real consumer or live-ingress release gates and is absent from tagged 0.9.1.
+
 ## Example and distribution boundary
 
 Follow [Example website](Example-website) for Docker startup, scenarios, live ingress and application checks. Examples are excluded from package source archives through `.gitattributes` and Composer archive configuration; a Git clone retains them. The example's runtime dependencies are separate from the library's autoloading and dependency requirements.

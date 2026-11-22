@@ -12,11 +12,13 @@ Planning baseline: 0.9.1 Cirrus at `51efce6322f857b02f950036391ce9418df8112a`, 2
 - Keep the SDK coherent, typed, structured and usable from DI, facades, Blade and tests. Unknown values and effects must be explicit.
 - Owner scope update on 2026-11-21: remove postal codes and postal-code enrichment from initial 1.x requirements, including [#21](https://github.com/moztopia/moztopia-cloudflare/issues/21). Coordinates and metro code remain planned. This supersedes the earlier postal-code requirement; no later release or GeoLookup dependency is selected.
 
-## Unresolved owner decisions and explicit holds
+## Implementation decisions approved on 2026-11-22
 
-### Consumer-testing contract — [#9](https://github.com/moztopia/moztopia-cloudflare/issues/9)
+The owner approved Laravel-native facade mocking plus explicit immutable request fixtures for [#9](https://github.com/moztopia/moztopia-cloudflare/issues/9). Keep `Visitor` and `RequestContext` final/readonly; make only the context service mockable. Fixtures supply headers/server variables/trusted-proxy data without changing live request/configuration. This supersedes the historical contract-review hold. Implementation and executable examples remain pending until its issue PR is accepted.
 
-Choose and review the proposed interface/binding/fake/fixture contract before runtime implementation. The current final service cannot be replaced by ordinary facade `shouldReceive()` mocking. The planning goal has not approved a specific replacement design. Preserve existing acceptance and historical attribution/estimate; the updated estimate is separately explained on the issue.
+The owner also approved dependent issue PRs into a temporary WIP branch for each release, followed by one validated `develop` integration per complete release. The core collects in `wip/0/14-core-phase`; the planned versions remain 0.10.0, 0.11.0 and 1.0.0 Cirrus. Child merges do not cut numeric versions/tags. Delete each completed issue branch after verifying its exact tip is preserved; delete the temporary release branch after its own `develop` merge. The owner subsequently instructed us to complete the work and open/merge the PR to `main` after the release checks pass. No live Cloudflare hostname or external configuration change is selected by those approvals.
+
+## Outstanding decisions
 
 ### Approved live target and allowed changes — [#24](https://github.com/moztopia/moztopia-cloudflare/issues/24)
 
@@ -36,9 +38,9 @@ Compatible identifiers/precedence belong to [#19](https://github.com/moztopia/mo
 
 ## Selection and scheduling
 
-Recommend **[#19](https://github.com/moztopia/moztopia-cloudflare/issues/19) first**. It has no native implementation prerequisite and establishes identifiers/configuration used by later work. The supported CI issue [#23](https://github.com/moztopia/moztopia-cloudflare/issues/23) can run independently when selected. [#9](https://github.com/moztopia/moztopia-cloudflare/issues/9) retains its owner-review hold, even if its other dependencies are later satisfied.
+The coexistence work [#19](https://github.com/moztopia/moztopia-cloudflare/issues/19) and supported CI [#23](https://github.com/moztopia/moztopia-cloudflare/issues/23) are accepted into the temporary core WIP branch through PRs #51 and #52. Their merged issue branches are deleted locally and remotely. Continue with the approved testing contract #9 and geography #21, then diagnostics, isolation and controlled live validation. The live-target hold remains in place.
 
-Only the planning task is selected into the current week. All new delivery/candidate/discovery issues remain Backlog / Backlog, without Planned week or due date. Milestone names express release scope or candidate buckets; they do not promise calendar dates. Do not mark an issue Ready merely because its title has a version or its priority is High.
+The implementation goal is active in the week of 2026-11-16. Selected core work is tracked in Project #67; unselected delivery/candidate/discovery issues retain their actual Backlog placement without an inferred release date. Milestone names express release scope or candidate buckets; they do not promise calendar dates. Do not mark an issue Ready merely because its title has a version or its priority is High.
 
 ## How holds and attribution are represented
 

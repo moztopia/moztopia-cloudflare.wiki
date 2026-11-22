@@ -27,7 +27,7 @@ The example passed 29 tests with 634 assertions. Its browser verification covere
 
 These synthetic checks do not establish a working live Cloudflare ingress. Live routing remains unverified. No CI or publication workflow is configured in the current repository. Planned automation and real-ingress validation are listed on the [Roadmap](Roadmap).
 
-An [unreleased CI workflow](Unreleased-core#independent-ci-work) is being prepared separately under issue #23. The statement above describes tagged/integrated source 0.9.1; a work-in-progress branch or local workflow linter does not establish passing GitHub automation.
+An [unreleased CI workflow](Unreleased-core#collected-ci-work) has passed actual GitHub checks and is collected with the coexistence changes in the temporary core WIP branch under issue #23. The statement above describes tagged/integrated source 0.9.1; a work-in-progress branch or local workflow linter does not establish passing GitHub automation.
 
 For application-owned view and request tests, including the current final-service facade-mocking limitation, read [Blade and testing](Blade-and-testing).
 

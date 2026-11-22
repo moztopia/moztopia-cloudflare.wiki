@@ -65,4 +65,11 @@ The workflow passes local actionlint/schema/shell validation, including eight ch
 
 Updated CI head `47e81d0943c302c2a4aea6d6618e219fde432fed` passed all nine jobs in [run 44976031979](https://github.com/moztopia/moztopia-cloudflare/actions/runs/44976031979), and its phase-push [run 44976151681](https://github.com/moztopia/moztopia-cloudflare/actions/runs/44976151681) passed. After resolving only the two changelog entries, combined source `fd765b34066043e7adae95d0761f34988b5a456c` passed all nine jobs in [run 44976238430](https://github.com/moztopia/moztopia-cloudflare/actions/runs/44976238430), including actual fresh-image build, example tests/formatting and Compose loopback HTTP verification on GitHub. PR #51 then merged at `0c468599fde6989f884f80ee10cd7a533f049bb3`. This successful runner evidence complements the earlier local Docker-network limitations; it does not establish a live Cloudflare ingress or complete the whole core release.
 
+
+## Supported consumer testing
+
+Source `905518bc31f0b8a2c60e79b722b743c61513c82a` implements the owner-approved [#9](https://github.com/moztopia/moztopia-cloudflare/issues/9) contract through [PR #53](https://github.com/moztopia/moztopia-cloudflare/pull/53): native facade mocks share freshly resolved typed injection, snapshots remain final/readonly, and explicit immutable RequestFixture data covers known/missing/malformed/untrusted scenarios without live-state mutation. See [Blade and testing](Blade-and-testing#unreleased-0100-testing-contract) for runnable consumer patterns and teardown semantics.
+
+The original final-class failure was reproduced before the correction. All six PHP/framework combinations pass **72 tests / 207 assertions** each; package Pint passes for 42 files. The PHP 8.5.13 example passes **33 tests / 646 assertions** and Pint for 26 files, including four public-fixture UI cases. Strict package/example Composer validation passes. Actual [GitHub run 44977012233](https://github.com/moztopia/moztopia-cloudflare/actions/runs/44977012233) passed all nine jobs at that exact source head, including the fresh example image and Compose HTTP smoke check. These checks do not replace the separate long-lived-worker/real-ingress/final-consumer release gates.
+
 Maintained by-dolly.

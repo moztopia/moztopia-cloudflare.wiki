@@ -25,7 +25,29 @@ When a country marker is present, `countryCode` remains null. A marker is not an
 
 Location describes Cloudflare's estimate for the visitor IP. It is not precise physical location, verified residence, language preference, delivery eligibility or authorization.
 
-Latitude, longitude and metro code are planned additions; they are not properties in 0.9.0. Postal-code support is excluded from the initial 1.x requirements and has no promised release target.
+## Unreleased additional visitor properties
+
+Source `b52f0eeb485f67119f209094ce546096427358bf` implements these additions toward 0.10.0 Cirrus; they are absent from tagged 0.9.1:
+
+- `latitude`: nullable float parsed from `CF-IPLatitude`, bounded from −90 through 90 inclusive.
+- `longitude`: nullable float parsed from `CF-IPLongitude`, bounded from −180 through 180 inclusive.
+- `metroCode`: nullable numeric identifier string from `CF-Metro-Code`, accepting 1–16 ASCII digits and preserving leading zeroes. The length bound is package validation, not a claimed Cloudflare wire limit.
+
+Coordinates accept bounded signed decimal strings and return finite floats. Exponent notation, non-finite values, duplicate headers, invalid UTF-8/control characters and values outside the coordinate bounds are rejected. Each field is independent: an invalid latitude does not discard a valid longitude. Existing constructor arguments retain their positions; the three nullable properties are appended. Manually constructed snapshots remain application-supplied data.
+
+Zero is valid. Avoid a truthiness check in Blade:
+
+```blade
+@if ($visitor->latitude !== null && $visitor->longitude !== null)
+    <p>Estimated coordinates: {{ $visitor->latitude }}, {{ $visitor->longitude }}</p>
+@else
+    <p>Location coordinates unavailable</p>
+@endif
+```
+
+Rich metadata depends on the zone’s enabled [Add visitor location headers Managed Transform](https://developers.cloudflare.com/rules/transform/managed-transforms/reference/#add-visitor-location-headers) and a verified trusted ingress. Country availability alone does not prove the richer fields are supplied. Cloudflare describes [latitude](https://developers.cloudflare.com/ruleset-engine/rules-language/fields/reference/ip.src.lat/), [longitude](https://developers.cloudflare.com/ruleset-engine/rules-language/fields/reference/ip.src.lon/) and [metro](https://developers.cloudflare.com/ruleset-engine/rules-language/fields/reference/ip.src.metro_code/) wire fields as strings; the coordinate float results are a deliberate SDK contract. These remain approximate IP-derived metadata, with no reverse geocoding, account secret, locale change or hidden network call.
+
+Postal-code support is excluded from the initial 1.x requirements and has no promised release target. Missing geographic values remain unknown without a GeoLookup dependency.
 
 ## Request context properties
 

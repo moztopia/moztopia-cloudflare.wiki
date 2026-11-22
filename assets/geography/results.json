@@ -1,0 +1,493 @@
+{
+  "browser": "159.0.8154.6",
+  "cases": [
+    {
+      "name": "390-en-light",
+      "viewport": 390,
+      "pageWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "Latitude",
+          "value": "13.7563",
+          "left": 18.59375,
+          "right": 195
+        },
+        {
+          "label": "Longitude",
+          "value": "100.5018",
+          "left": 195,
+          "right": 371.40625
+        },
+        {
+          "label": "Metro code",
+          "value": "Unavailable",
+          "left": 18.59375,
+          "right": 195
+        }
+      ]
+    },
+    {
+      "name": "390-en-dark",
+      "viewport": 390,
+      "pageWidth": 390,
+      "lang": "en",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "Latitude",
+          "value": "13.7563",
+          "left": 18.59375,
+          "right": 195
+        },
+        {
+          "label": "Longitude",
+          "value": "100.5018",
+          "left": 195,
+          "right": 371.40625
+        },
+        {
+          "label": "Metro code",
+          "value": "Unavailable",
+          "left": 18.59375,
+          "right": 195
+        }
+      ]
+    },
+    {
+      "name": "390-th-light",
+      "viewport": 390,
+      "pageWidth": 390,
+      "lang": "th",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "ละติจูด",
+          "value": "13.7563",
+          "left": 18.59375,
+          "right": 195
+        },
+        {
+          "label": "ลองจิจูด",
+          "value": "100.5018",
+          "left": 195,
+          "right": 371.40625
+        },
+        {
+          "label": "รหัสเขตมหานคร",
+          "value": "ไม่มีข้อมูล",
+          "left": 18.59375,
+          "right": 195
+        }
+      ]
+    },
+    {
+      "name": "390-th-dark",
+      "viewport": 390,
+      "pageWidth": 390,
+      "lang": "th",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "ละติจูด",
+          "value": "13.7563",
+          "left": 18.59375,
+          "right": 195
+        },
+        {
+          "label": "ลองจิจูด",
+          "value": "100.5018",
+          "left": 195,
+          "right": 371.40625
+        },
+        {
+          "label": "รหัสเขตมหานคร",
+          "value": "ไม่มีข้อมูล",
+          "left": 18.59375,
+          "right": 195
+        }
+      ]
+    },
+    {
+      "name": "390-ar-light",
+      "viewport": 390,
+      "pageWidth": 390,
+      "lang": "ar",
+      "dir": "rtl",
+      "values": [
+        {
+          "label": "خط العرض",
+          "value": "13.7563",
+          "left": 195,
+          "right": 371.40625
+        },
+        {
+          "label": "خط الطول",
+          "value": "100.5018",
+          "left": 18.59375,
+          "right": 195
+        },
+        {
+          "label": "رمز المنطقة الحضرية",
+          "value": "غير متاح",
+          "left": 195,
+          "right": 371.40625
+        }
+      ]
+    },
+    {
+      "name": "390-ar-dark",
+      "viewport": 390,
+      "pageWidth": 390,
+      "lang": "ar",
+      "dir": "rtl",
+      "values": [
+        {
+          "label": "خط العرض",
+          "value": "13.7563",
+          "left": 195,
+          "right": 371.40625
+        },
+        {
+          "label": "خط الطول",
+          "value": "100.5018",
+          "left": 18.59375,
+          "right": 195
+        },
+        {
+          "label": "رمز المنطقة الحضرية",
+          "value": "غير متاح",
+          "left": 195,
+          "right": 371.40625
+        }
+      ]
+    },
+    {
+      "name": "768-en-light",
+      "viewport": 768,
+      "pageWidth": 768,
+      "lang": "en",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "Latitude",
+          "value": "13.7563",
+          "left": 33,
+          "right": 267
+        },
+        {
+          "label": "Longitude",
+          "value": "100.5018",
+          "left": 267,
+          "right": 501
+        },
+        {
+          "label": "Metro code",
+          "value": "Unavailable",
+          "left": 501,
+          "right": 735
+        }
+      ]
+    },
+    {
+      "name": "768-en-dark",
+      "viewport": 768,
+      "pageWidth": 768,
+      "lang": "en",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "Latitude",
+          "value": "13.7563",
+          "left": 33,
+          "right": 267
+        },
+        {
+          "label": "Longitude",
+          "value": "100.5018",
+          "left": 267,
+          "right": 501
+        },
+        {
+          "label": "Metro code",
+          "value": "Unavailable",
+          "left": 501,
+          "right": 735
+        }
+      ]
+    },
+    {
+      "name": "768-th-light",
+      "viewport": 768,
+      "pageWidth": 768,
+      "lang": "th",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "ละติจูด",
+          "value": "13.7563",
+          "left": 33,
+          "right": 267
+        },
+        {
+          "label": "ลองจิจูด",
+          "value": "100.5018",
+          "left": 267,
+          "right": 501
+        },
+        {
+          "label": "รหัสเขตมหานคร",
+          "value": "ไม่มีข้อมูล",
+          "left": 501,
+          "right": 735
+        }
+      ]
+    },
+    {
+      "name": "768-th-dark",
+      "viewport": 768,
+      "pageWidth": 768,
+      "lang": "th",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "ละติจูด",
+          "value": "13.7563",
+          "left": 33,
+          "right": 267
+        },
+        {
+          "label": "ลองจิจูด",
+          "value": "100.5018",
+          "left": 267,
+          "right": 501
+        },
+        {
+          "label": "รหัสเขตมหานคร",
+          "value": "ไม่มีข้อมูล",
+          "left": 501,
+          "right": 735
+        }
+      ]
+    },
+    {
+      "name": "768-ar-light",
+      "viewport": 768,
+      "pageWidth": 768,
+      "lang": "ar",
+      "dir": "rtl",
+      "values": [
+        {
+          "label": "خط العرض",
+          "value": "13.7563",
+          "left": 501,
+          "right": 735
+        },
+        {
+          "label": "خط الطول",
+          "value": "100.5018",
+          "left": 267,
+          "right": 501
+        },
+        {
+          "label": "رمز المنطقة الحضرية",
+          "value": "غير متاح",
+          "left": 33,
+          "right": 267
+        }
+      ]
+    },
+    {
+      "name": "768-ar-dark",
+      "viewport": 768,
+      "pageWidth": 768,
+      "lang": "ar",
+      "dir": "rtl",
+      "values": [
+        {
+          "label": "خط العرض",
+          "value": "13.7563",
+          "left": 501,
+          "right": 735
+        },
+        {
+          "label": "خط الطول",
+          "value": "100.5018",
+          "left": 267,
+          "right": 501
+        },
+        {
+          "label": "رمز المنطقة الحضرية",
+          "value": "غير متاح",
+          "left": 33,
+          "right": 267
+        }
+      ]
+    },
+    {
+      "name": "1440-en-light",
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "Latitude",
+          "value": "13.7563",
+          "left": 266,
+          "right": 470.46875
+        },
+        {
+          "label": "Longitude",
+          "value": "100.5018",
+          "left": 470.46875,
+          "right": 674.953125
+        },
+        {
+          "label": "Metro code",
+          "value": "Unavailable",
+          "left": 674.953125,
+          "right": 879.4375
+        }
+      ]
+    },
+    {
+      "name": "1440-en-dark",
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "lang": "en",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "Latitude",
+          "value": "13.7563",
+          "left": 266,
+          "right": 470.46875
+        },
+        {
+          "label": "Longitude",
+          "value": "100.5018",
+          "left": 470.46875,
+          "right": 674.953125
+        },
+        {
+          "label": "Metro code",
+          "value": "Unavailable",
+          "left": 674.953125,
+          "right": 879.4375
+        }
+      ]
+    },
+    {
+      "name": "1440-th-light",
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "lang": "th",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "ละติจูด",
+          "value": "13.7563",
+          "left": 266,
+          "right": 470.46875
+        },
+        {
+          "label": "ลองจิจูด",
+          "value": "100.5018",
+          "left": 470.46875,
+          "right": 674.953125
+        },
+        {
+          "label": "รหัสเขตมหานคร",
+          "value": "ไม่มีข้อมูล",
+          "left": 674.953125,
+          "right": 879.4375
+        }
+      ]
+    },
+    {
+      "name": "1440-th-dark",
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "lang": "th",
+      "dir": "ltr",
+      "values": [
+        {
+          "label": "ละติจูด",
+          "value": "13.7563",
+          "left": 266,
+          "right": 470.46875
+        },
+        {
+          "label": "ลองจิจูด",
+          "value": "100.5018",
+          "left": 470.46875,
+          "right": 674.953125
+        },
+        {
+          "label": "รหัสเขตมหานคร",
+          "value": "ไม่มีข้อมูล",
+          "left": 674.953125,
+          "right": 879.4375
+        }
+      ]
+    },
+    {
+      "name": "1440-ar-light",
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "lang": "ar",
+      "dir": "rtl",
+      "values": [
+        {
+          "label": "خط العرض",
+          "value": "13.7563",
+          "left": 969.53125,
+          "right": 1174
+        },
+        {
+          "label": "خط الطول",
+          "value": "100.5018",
+          "left": 765.046875,
+          "right": 969.53125
+        },
+        {
+          "label": "رمز المنطقة الحضرية",
+          "value": "غير متاح",
+          "left": 560.5625,
+          "right": 765.046875
+        }
+      ]
+    },
+    {
+      "name": "1440-ar-dark",
+      "viewport": 1440,
+      "pageWidth": 1440,
+      "lang": "ar",
+      "dir": "rtl",
+      "values": [
+        {
+          "label": "خط العرض",
+          "value": "13.7563",
+          "left": 969.53125,
+          "right": 1174
+        },
+        {
+          "label": "خط الطول",
+          "value": "100.5018",
+          "left": 765.046875,
+          "right": 969.53125
+        },
+        {
+          "label": "رمز المنطقة الحضرية",
+          "value": "غير متاح",
+          "left": 560.5625,
+          "right": 765.046875
+        }
+      ]
+    }
+  ],
+  "fallback": "Arabic mobile missing-data state passed",
+  "pageErrors": []
+}

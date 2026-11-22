@@ -78,4 +78,11 @@ The example source is covered by the repository’s Apache-2.0 license; third-pa
 
 Source: [Compose configuration](https://github.com/moztopia/moztopia-cloudflare/blob/0.9.0/examples/website/docker-compose.yaml).
 
+
+## Unreleased geography harness
+
+The core work in source `b52f0eeb485f67119f209094ce546096427358bf` adds latitude, longitude and metro-code rows to the visitor page and inspector allowlist. Existing Bangkok, London and Dubai simulations include synthetic coordinates; malformed/untrusted/missing cases demonstrate unknown values. Public request-fixture tests also exercise valid zero coordinates and a leading-zero metro identifier through the actual UI. Labels are populated in English, Thai and Arabic; numbers/identifiers are shown as direction-isolated SDK code values. These additions are not in tagged 0.9.1.
+
+See [Unreleased core](Unreleased-core#supplied-geography) for the exact source, CI run, 18-case responsive browser evidence, screenshots and tool limitations. Approximate IP context does not choose a locale, currency or user preference.
+
 Maintained by-dolly.
